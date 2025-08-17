@@ -1,0 +1,275 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(rgb(237, 121, 54),rgb(255, 221, 0));
+    font-style: sans-serif;
+}
+
+.big-container{
+    display: flex;
+    flex-direction: column;
+    row-gap: 2rem;
+    align-items: center;
+    width: 95%;
+}
+
+.todo-container,
+.task-container {
+  flex-direction: column;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0px 4px 12px rgb(0, 0, 0);
+  width: 90%;
+  max-width: 400px;
+  gap: 1rem;
+}
+
+.todo-container{
+    display: flex;
+    margin-top: 2rem;
+    background: white;
+}
+
+.task-container{
+    display: none;
+    background: #fafafa
+}
+
+#taskinput,
+#addtask {
+  font-size: 1rem;
+  padding: 0.5rem;
+}
+
+.add-bar{
+    display: flex;
+    gap: 0.5rem;
+}
+
+.add-bar input{
+    flex: 1;
+    flex-wrap: wrap;
+}
+
+#tasklist li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffb300;
+    border-radius: 0.5rem;
+    padding: 0.6rem 1rem;
+    box-shadow: 0px 2px 6px;
+    width: 100%;
+    box-sizing: border-box;
+    color: white;
+}
+
+#tasklist li span {
+    flex: 1;
+    margin-left: 0.5rem; 
+    font-size: 18px;
+    word-break: break-word; 
+}
+
+h2 {
+    text-align: center;          /* centers the text */
+    font-size: 1.8rem;             /* bigger, but not too huge */
+    font-weight: 600;            /* semi-bold for emphasis */
+    color: #4a148c;                 /* dark gray instead of harsh black */
+    margin-bottom: 20px;         /* space below heading */
+    letter-spacing: 1px;         /* a bit of breathing space between letters */
+    text-transform: capitalize;   /* optional: makes it look bold & neat */
+}
+
+input[type="checkbox"]{
+    transform: scale(1.5);
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+input[type="text"]{
+    border-color: #000;
+    border-radius: 15px;
+}
+
+#tasklist {
+  list-style: none;  
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#addtask{
+    background: #4CAF50;
+    color: white;
+}
+
+.action-btns {
+  display: flex;
+  gap: 10px;   /* space between them */
+  margin-top: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.rmv-cmp-btn{
+    background: #ff9800;
+    color: white;
+}
+
+.rmvall-btn{
+    background: #f44336;
+    color: white;
+}
+
+.completed{
+    color: green;
+    cursor: default;
+}
+.delete-btn{
+    margin-left: 5px;
+    height: 20px;
+    width: 25px;
+    background-color: #f32a14;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    color: white;
+}
+.edit-btn{
+    margin-left: 15px;
+    height: 20px;
+    width: 50px;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    background-color:#007bff;
+}
+
+.delete-btn,
+.edit-btn,
+.save-btn
+{
+    display: flex;                /* enable flex layout */
+    align-items: center;          /* center text vertically */
+    justify-content: center;      /* center text horizontally */
+    height: 20px;
+    line-height: 20px;            /* match line height to height */
+    padding: 0;                   /* remove default padding */
+}
+
+.filter-btn {
+    padding: 0.6rem 1.2rem;
+    margin: 0.4rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(0.85rem, 2vw, 0.95rem);
+    font-weight: 500;
+    transition: all 0.3s ease;
+    color: #fff; /* text always white for contrast */
+    flex-shrink: 0;
+}
+
+.btngrp{
+    display: flex;
+    gap: 1px;
+}
+
+#filters{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0px; /* consistent spacing */
+}
+
+.filter-btn.all {
+    background-color: #6c63ff; /* Purple */
+}
+
+.filter-btn.active {
+    background-color: #28a745; /* Green */
+}
+
+.filter-btn.completed {
+    background-color: #007bff; /* Blue */
+}
+
+.filter-btn.selected {
+    box-shadow: 0px 4px 12px;
+    border: 2px solid #000;
+}
+
+.task-text{
+    cursor: pointer;
+}
+
+.save-btn{
+    background-color: #2ecc71;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    margin-left: 15px;
+    height: 20px;
+    width: 50px;
+    text-align: center;
+    cursor: pointer;
+}
+
+button{
+    border: none;
+    border-radius: 0.4rem;
+    padding: 0.5rem 1rem;
+}
+
+button:hover{
+    filter: brightness(1.2);
+    box-shadow: 4px 4px 12px black;
+}
+
+#active-counter {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.9rem;           /* small but readable */
+    color: white;               /* muted gray tone */
+    font-weight: 500;          /* medium emphasis */
+    margin: 0;             /* some breathing room */
+    padding: 0.5rem 1rem;
+    background: #6f42c1;       /* subtle background */
+    border-radius: 8px;        /* soft pill-shape */
+    display: flex;     /* wraps around text */
+    box-shadow: 4px 4px 6px black; /* subtle depth */
+    white-space: nowrap;
+}
+
+
+@media (max-width: 600px) {
+  .todo-container,
+  .task-container {
+    padding: 1rem;
+  }
+  
+  button {
+    padding: 0.5rem;
+    font-size: 0.7rem;
+  }
+  .action-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filter-btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+    }
+}

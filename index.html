@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+</head>
+<body>
+    <div class="big-container">
+        <div class="todo-container">
+        <h2>
+            My To-Do List
+        </h2>
+
+        <div id="filters" class="filter-section">
+            <div class="btngrp">
+                <button id="allBtn" class="filter-btn all" data-filter="All">All</button>
+                <button id="activeBtn" class="filter-btn active" data-filter="Active">Active</button>
+                <button id="completedBtn" class="filter-btn completed" data-filter="Completed">Completed</button>
+            </div>
+            <p id="active-counter">0 tasks left</p>
+        </div>
+
+        <div class="add-bar">
+            <input type="text" id="taskinput" placeholder="Add a new task">
+            <button type="submit" id="addtask">Add Task</button>
+        </div>
+
+        <div class="action-btns">
+            <button class="rmv-cmp-btn">Remove Completed Tasks</button>
+            <button class="rmvall-btn">Clear All Tasks</button>
+        </div>
+
+        </div>
+
+        <div id="taskContainer" class="task-container">
+            <ul id="tasklist">
+
+            </ul>
+        </div>
+    </div>
+        <script src="script.js"></script>
+    
+</body>
+</html>
